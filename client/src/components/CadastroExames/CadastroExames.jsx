@@ -24,9 +24,9 @@ const CadastroExames = (props) => {
         minHeight: "100vh",
         display: "flex",
         justifyContent: "center",
-        alignItems: "flex-start",
-        paddingTop: "80px",
-        paddingBottom: "50px",
+        alignItems: "center", // CENTRALIZA VERTICALMENTE
+        backgroundColor: "#0E1E5B",
+        padding: "40px 0",
       }}
     >
       <div
@@ -34,6 +34,8 @@ const CadastroExames = (props) => {
           width: "100%",
           maxWidth: "900px",
           textAlign: "left",
+          backgroundColor: "#0E1E5B",
+          padding: "40px 50px",
         }}
       >
         <h2
@@ -41,7 +43,7 @@ const CadastroExames = (props) => {
             fontWeight: "bold",
             fontSize: "36px",
             marginBottom: "50px",
-            marginLeft: "150px",
+            textAlign: "center",
           }}
         >
           Cadastrar no Exame
@@ -61,18 +63,17 @@ const CadastroExames = (props) => {
             style={{
               display: "flex",
               alignItems: "center",
-              justifyContent: "flex-start",
               width: "100%",
               maxWidth: "700px",
             }}
           >
             <Form.Label
               style={{
-                width: "30%",
-                textAlign: "left",
+                width: "35%",
+                textAlign: "right",
                 fontWeight: "500",
                 fontSize: "18px",
-                margin: 0,
+                marginRight: "15px",
               }}
             >
               Nome do colaborador
@@ -82,7 +83,7 @@ const CadastroExames = (props) => {
               placeholder="Buscar colaborador ou Matrícula"
               {...register("colaborador", { required: true })}
               style={{
-                width: "70%",
+                width: "65%",
                 height: "48px",
                 fontSize: "16px",
                 borderRadius: "6px",
@@ -97,18 +98,17 @@ const CadastroExames = (props) => {
             style={{
               display: "flex",
               alignItems: "center",
-              justifyContent: "flex-start",
               width: "100%",
               maxWidth: "700px",
             }}
           >
             <Form.Label
               style={{
-                width: "30%",
-                textAlign: "left",
+                width: "35%",
+                textAlign: "right",
                 fontWeight: "500",
                 fontSize: "18px",
-                margin: 0,
+                marginRight: "15px",
               }}
             >
               Nome do Exame
@@ -117,7 +117,7 @@ const CadastroExames = (props) => {
               type="text"
               {...register("nomeExame", { required: true })}
               style={{
-                width: "70%",
+                width: "65%",
                 height: "48px",
                 fontSize: "16px",
                 borderRadius: "6px",
@@ -132,18 +132,17 @@ const CadastroExames = (props) => {
             style={{
               display: "flex",
               alignItems: "center",
-              justifyContent: "flex-start",
               width: "100%",
               maxWidth: "700px",
             }}
           >
             <Form.Label
               style={{
-                width: "30%",
-                textAlign: "left",
+                width: "35%",
+                textAlign: "right",
                 fontWeight: "500",
                 fontSize: "18px",
-                margin: 0,
+                marginRight: "15px",
               }}
             >
               Descrição
@@ -152,7 +151,7 @@ const CadastroExames = (props) => {
               type="text"
               {...register("descricao", { required: true })}
               style={{
-                width: "70%",
+                width: "65%",
                 height: "48px",
                 fontSize: "16px",
                 borderRadius: "6px",
@@ -167,18 +166,17 @@ const CadastroExames = (props) => {
             style={{
               display: "flex",
               alignItems: "center",
-              justifyContent: "flex-start",
               width: "100%",
               maxWidth: "700px",
             }}
           >
             <Form.Label
               style={{
-                width: "30%",
-                textAlign: "left",
+                width: "35%",
+                textAlign: "right",
                 fontWeight: "500",
                 fontSize: "18px",
-                margin: 0,
+                marginRight: "15px",
               }}
             >
               Validade (em meses)
@@ -187,7 +185,7 @@ const CadastroExames = (props) => {
               type="number"
               {...register("validade", { required: true, min: 1 })}
               style={{
-                width: "70%",
+                width: "65%",
                 height: "48px",
                 fontSize: "16px",
                 borderRadius: "6px",
@@ -211,22 +209,6 @@ const CadastroExames = (props) => {
           >
             SALVAR
           </Button>
-
-          {/* Botão VOLTAR */}
-          <div style={{ marginTop: "30px" }}>
-            <Button
-              variant="link"
-              style={{
-                color: "white",
-                textDecoration: "none",
-                fontWeight: "500",
-                fontSize: "18px",
-              }}
-              onClick={() => window.history.back()}
-            >
-              VOLTAR
-            </Button>
-          </div>
         </Form>
       </div>
     </div>

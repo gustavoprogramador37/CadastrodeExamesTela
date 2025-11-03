@@ -25,7 +25,7 @@
       "imagemUrl": null
     }
   ],
-  "Exames": [
+  "exames": [
     {
       "id": "1",
       "SKU": "0123456789",
